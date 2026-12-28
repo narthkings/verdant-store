@@ -1,0 +1,32 @@
+.detail-page { padding: 0 clamp(22px, 3vw, 68px) 72px; background: var(--color-cream); }
+.breadcrumbs { min-height: 86px; display: flex; flex-wrap: wrap; align-items: center; gap: 13px; color: var(--color-muted); }
+.breadcrumbs a:hover { color: var(--color-terracotta); }
+.breadcrumbs [aria-current="page"] { color: var(--color-ink); }
+.detail-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(28px, 3.5vw, 64px); }
+.detail-gallery > img { width: 100%; aspect-ratio: 1 / .92; display: block; object-fit: cover; border: 1px solid var(--color-line); border-radius: 20px; background: var(--color-sand); }
+.plant-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; border: 1px solid var(--color-line); border-radius: 18px; padding: 22px; background: var(--color-sand); }
+.plant-facts div { display: flex; flex-direction: column; gap: 4px; }
+.plant-facts span { color: var(--color-muted); }
+.plant-facts strong { font-size: 1rem; }
+.detail-panel { margin-top: 0; border: 1px solid var(--color-line); border-radius: 20px; padding: clamp(28px, 3vw, 52px); background: #fff; }
+.detail-badge { display: inline-flex; border-radius: 99px; padding: 8px 16px; background: #f5e5dc; color: #82402a; }
+.detail-panel h1 { margin: 12px 0 6px; font: 600 clamp(2.8rem, 4vw, 4.3rem)/1.08 var(--font-display); }
+.detail-price { margin: 0; font-size: 1.55rem; font-weight: 650; }
+.detail-description { margin: 28px 0 32px; color: var(--color-muted); font-size: clamp(1.1rem, 1.5vw, 1.4rem); line-height: 1.5; }
+.pot-options { display: flex; flex-wrap: wrap; gap: 10px; border: 0; padding: 0; margin: 0 0 28px; }
+.pot-options legend { width: 100%; margin-bottom: 10px; color: var(--color-muted); }
+.pot-options button { border: 1px solid var(--color-line); border-radius: 99px; padding: 12px 17px; background: #fff; color: var(--color-ink); font: inherit; cursor: pointer; }
+.pot-options button.selected { border-color: var(--color-forest); background: var(--color-forest); color: #fff; }
+.detail-actions { display: flex; align-items: center; gap: 16px; }
+.quantity-stepper { min-width: 145px; height: 58px; display: flex; align-items: center; justify-content: space-around; border: 1px solid var(--color-line); border-radius: 99px; background: #f1efe8; }
+.quantity-stepper button { border: 0; background: transparent; color: var(--color-ink); font-size: 1.3rem; cursor: pointer; }
+.quantity-stepper span { min-width: 20px; text-align: center; font-weight: 650; }
+.add-to-bag { min-height: 58px; display: flex; flex: 1; align-items: center; justify-content: center; gap: 14px; border: 0; border-radius: 99px; padding: 10px 18px; background: var(--color-terracotta); color: #fff; font: 650 1.05rem var(--font-body); cursor: pointer; }
+.add-to-bag span { width: 28px; height: 28px; display: inline-grid; place-items: center; border-radius: 50%; background: #fff; color: var(--color-terracotta); font-size: 1.2rem; }
+.detail-view-bag { display: inline-block; margin: 16px 0 0 8px; color: var(--color-forest); text-decoration: underline; }
+.related-products { margin-top: 58px; border-top: 1px solid var(--color-line); padding-top: 48px; }
+.related-products h2 { margin: 0 0 28px; font: 600 clamp(2rem, 3vw, 2.8rem)/1.1 var(--font-display); }
+.related-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 22px; }
+.detail-missing { min-height: 50vh; display: grid; place-content: center; justify-items: start; padding: 32px; }
+@media (max-width: 900px) { .detail-layout { grid-template-columns: 1fr; } .detail-gallery > img { aspect-ratio: 1 / .76; } .related-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 620px) { .detail-page { padding-bottom: 48px; } .breadcrumbs { min-height: 64px; gap: 8px; font-size: .88rem; } .detail-panel { padding: 26px 20px; border-radius: 16px; } .detail-panel h1 { font-size: 2.7rem; } .detail-description { margin: 20px 0 25px; font-size: 1.05rem; } .plant-facts { padding: 16px 12px; gap: 8px; } .plant-facts span { font-size: .82rem; } .plant-facts strong { font-size: .85rem; } .detail-actions { flex-direction: column; align-items: stretch; } .quantity-stepper { width: 145px; } .related-products { margin-top: 42px; padding-top: 34px; } }
